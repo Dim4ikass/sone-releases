@@ -1,0 +1,36 @@
+{
+  "name": "Sone",
+  "subtitle": "Music player for iPhone",
+  "description": "Official Sone iOS builds for SideStore and AltStore.",
+  "iconURL": "https://raw.githubusercontent.com/Dim4ikass/sone-releases/main/icon.png",
+  "tintColor": "#4A7DFF",
+  "identifier": "com.dim4ikass.sone.source",
+  "apps": [
+    {
+      "name": "Sone",
+      "bundleIdentifier": "com.dim4ikass.sone",
+      "developerName": "Dim4ikass",
+      "subtitle": "Music player for iPhone",
+      "localizedDescription": "Music player for iPhone with offline library, playlists, radio, equalizer, and cloud sync.",
+      "iconURL": "https://raw.githubusercontent.com/Dim4ikass/sone-releases/main/icon.png",
+      "tintColor": "#4A7DFF",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-25T18:03:30Z",
+          "localizedDescription": "- ci: auto-publish SideStore source and releases to sone-releases (fd411fe)\n- fix: remove black top gap on player sheet, fast auto-sync polling and theme migration (d23bc74)\n- feat: Cloudflare Workers + D1 cloud sync client, Keychain auth, sone://sync deep link and sync settings (768537f)\n- perf: app-wide 120hz optimization, rapid-skip coalescing, GPU player sheet, state isolation, image/SQLite tuning (4c5cfa5)\n- feat: matched-geometry player transition, micro-animations, track swipe actions, search history/filters and in-playlist search (bc68bcf)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.11/Sone.ipa",
+          "size": 6925398,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Sone uses the photos you pick as wallpaper and profile picture. They are stored only on this device."
+        }
+      }
+    }
+  ]
+}
