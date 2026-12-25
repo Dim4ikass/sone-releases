@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.12",
+          "buildVersion": "12",
+          "date": "2026-12-25T21:59:16Z",
+          "localizedDescription": "- feat: add v1.1 radio, disliked recommendations, and playlist suggestions (48ea8b4)\n- ci: auto-publish SideStore source and releases to sone-releases (fd411fe)\n- fix: remove black top gap on player sheet, fast auto-sync polling and theme migration (d23bc74)\n- feat: Cloudflare Workers + D1 cloud sync client, Keychain auth, sone://sync deep link and sync settings (768537f)\n- perf: app-wide 120hz optimization, rapid-skip coalescing, GPU player sheet, state isolation, image/SQLite tuning (4c5cfa5)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.12/Sone.ipa",
+          "size": 7058733,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.11",
           "buildVersion": "11",
           "date": "2026-12-25T18:03:30Z",
