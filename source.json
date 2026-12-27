@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.15",
+          "buildVersion": "15",
+          "date": "2026-12-27T00:15:58Z",
+          "localizedDescription": "- Resolve incoming playback before presenting it in the idle mini player (926dc73)\n- Preserve the exact track occurrence when resuming from another device (bff4341)\n- Restore automatic sync after background failures and refused profile switches (4aa576e)\n- Frame Scrapbook covers and captions with tilted paper, tape and section labels (405ed19)\n- perf(ios): isolate top edge scroll updates, keep settings previews alive, and scope glass containers (54fcb89)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.15/Sone.ipa",
+          "size": 7094621,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.14",
           "buildVersion": "14",
           "date": "2026-12-26T19:17:40Z",
