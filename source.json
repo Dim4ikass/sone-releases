@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.22",
+          "buildVersion": "22",
+          "date": "2026-12-27T16:01:10Z",
+          "localizedDescription": "- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)\n- Refine player and artist layouts, theme mix artwork and add optional motion wallpapers (78a5604)\n- Merge Milk and Neon into Neon Glass, bound design previews and refine playback and mix artwork (d6ab1be)\n- Animate player artwork, follow queue swipes, meter live PCM and enrich artist pages and crossfades (5555d1f)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.22/Sone.ipa",
+          "size": 12956622,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.21",
           "buildVersion": "21",
           "date": "2026-12-27T14:36:13Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Reduce scrolling work in Settings and Home and share the top edge blur with Songs (e544cfe)\n- feat: add v1.1 radio, disliked recommendations, and playlist suggestions (48ea8b4)\n- ci: auto-publish SideStore source and releases to sone-releases (fd411fe)\n- fix: remove black top gap on player sheet, fast auto-sync polling and theme migration (d23bc74)\n- feat: Cloudflare Workers + D1 cloud sync client, Keychain auth, sone://sync deep link and sync settings (768537f)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.13/Sone.ipa",
           "size": 7062013,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.12",
-          "buildVersion": "12",
-          "date": "2026-12-25T21:59:16Z",
-          "localizedDescription": "- feat: add v1.1 radio, disliked recommendations, and playlist suggestions (48ea8b4)\n- ci: auto-publish SideStore source and releases to sone-releases (fd411fe)\n- fix: remove black top gap on player sheet, fast auto-sync polling and theme migration (d23bc74)\n- feat: Cloudflare Workers + D1 cloud sync client, Keychain auth, sone://sync deep link and sync settings (768537f)\n- perf: app-wide 120hz optimization, rapid-skip coalescing, GPU player sheet, state isolation, image/SQLite tuning (4c5cfa5)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.12/Sone.ipa",
-          "size": 7058733,
           "minOSVersion": "18.0"
         }
       ],
