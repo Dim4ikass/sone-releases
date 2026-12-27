@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.23",
+          "buildVersion": "23",
+          "date": "2026-12-27T17:44:17Z",
+          "localizedDescription": "- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)\n- Refine player and artist layouts, theme mix artwork and add optional motion wallpapers (78a5604)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.23/Sone.ipa",
+          "size": 17152594,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.22",
           "buildVersion": "22",
           "date": "2026-12-27T16:01:10Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- perf(ios): isolate top edge scroll updates, keep settings previews alive, and scope glass containers (54fcb89)\n- Reduce scrolling work in Settings and Home and share the top edge blur with Songs (e544cfe)\n- feat: add v1.1 radio, disliked recommendations, and playlist suggestions (48ea8b4)\n- ci: auto-publish SideStore source and releases to sone-releases (fd411fe)\n- fix: remove black top gap on player sheet, fast auto-sync polling and theme migration (d23bc74)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.14/Sone.ipa",
           "size": 7067523,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.13",
-          "buildVersion": "13",
-          "date": "2026-12-26T13:52:09Z",
-          "localizedDescription": "- Reduce scrolling work in Settings and Home and share the top edge blur with Songs (e544cfe)\n- feat: add v1.1 radio, disliked recommendations, and playlist suggestions (48ea8b4)\n- ci: auto-publish SideStore source and releases to sone-releases (fd411fe)\n- fix: remove black top gap on player sheet, fast auto-sync polling and theme migration (d23bc74)\n- feat: Cloudflare Workers + D1 cloud sync client, Keychain auth, sone://sync deep link and sync settings (768537f)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.13/Sone.ipa",
-          "size": 7062013,
           "minOSVersion": "18.0"
         }
       ],
