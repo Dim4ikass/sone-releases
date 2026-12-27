@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.19",
+          "buildVersion": "19",
+          "date": "2026-12-27T12:42:58Z",
+          "localizedDescription": "- Share the Settings scroll edge across tabs and refine mix labels and player artwork (1ee77ee)\n- Control the PC queue and support confirmed handoff and opt-in headphone transfers (4bc25f4)\n- Streamline iPhone gallery and home gestures and add Connect remote controls (2e75a51)\n- Refine iPhone home, artist galleries, playback controls and design selection (cabda87)\n- Unify iPhone scroll edges and expand Home, artist profiles, player and audio controls (083b616)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.19/Sone.ipa",
+          "size": 9822527,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.18",
           "buildVersion": "18",
           "date": "2026-12-27T12:00:30Z",
