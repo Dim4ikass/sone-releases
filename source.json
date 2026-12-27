@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.18",
+          "buildVersion": "18",
+          "date": "2026-12-27T12:00:30Z",
+          "localizedDescription": "- Refine iPhone home, artist galleries, playback controls and design selection (cabda87)\n- Unify iPhone scroll edges and expand Home, artist profiles, player and audio controls (083b616)\n- Add four iPhone themes, swipeable design gallery, Home shelves and grouped EQ controls (94fd355)\n- Add the Blockwelt theme, pixel jukebox and adaptive landscapes on iOS (bc8cae2)\n- Adjust Home and player spacing and refresh recommendations on pull (2355987)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.18/Sone.ipa",
+          "size": 9679945,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.17",
           "buildVersion": "17",
           "date": "2026-12-27T10:52:00Z",
