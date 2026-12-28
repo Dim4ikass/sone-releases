@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.25",
+          "buildVersion": "25",
+          "date": "2026-12-28T23:30:59Z",
+          "localizedDescription": "- Rework Silk playback, streamline the queue and tune player and settings performance (c83391e)\n- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)\n- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.25/Sone.ipa",
+          "size": 17216373,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.24",
           "buildVersion": "24",
           "date": "2026-12-27T18:17:56Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Add four iPhone themes, swipeable design gallery, Home shelves and grouped EQ controls (94fd355)\n- Add the Blockwelt theme, pixel jukebox and adaptive landscapes on iOS (bc8cae2)\n- Adjust Home and player spacing and refresh recommendations on pull (2355987)\n- Resolve incoming playback before presenting it in the idle mini player (926dc73)\n- Preserve the exact track occurrence when resuming from another device (bff4341)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.16/Sone.ipa",
           "size": 9499886,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.15",
-          "buildVersion": "15",
-          "date": "2026-12-27T00:15:58Z",
-          "localizedDescription": "- Resolve incoming playback before presenting it in the idle mini player (926dc73)\n- Preserve the exact track occurrence when resuming from another device (bff4341)\n- Restore automatic sync after background failures and refused profile switches (4aa576e)\n- Frame Scrapbook covers and captions with tilted paper, tape and section labels (405ed19)\n- perf(ios): isolate top edge scroll updates, keep settings previews alive, and scope glass containers (54fcb89)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.15/Sone.ipa",
-          "size": 7094621,
           "minOSVersion": "18.0"
         }
       ],
