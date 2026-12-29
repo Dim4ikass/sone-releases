@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.32",
+          "buildVersion": "32",
+          "date": "2026-12-29T21:06:43Z",
+          "localizedDescription": "- Keep player seeks and buffers stable, show artwork sooner and preserve navigation across designs (3ee9858)\n- Keep scrolling blur at the top and align iOS playback, wallpaper and profile controls (309a0c5)\n- Stop system playback, stabilize player transitions and separate settings and saved library items (b7022f2)\n- Integrate Studio, curated foreground wallpapers and shared appearance controls (7dbe51b)\n- Refine iOS scroll-edge blur and Silk vinyl, restore the Aero meadow and refresh Scrapbook (40a5106)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.32/Sone.ipa",
+          "size": 26287690,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.31",
           "buildVersion": "31",
           "date": "2026-12-29T20:13:22Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)\n- Refine player and artist layouts, theme mix artwork and add optional motion wallpapers (78a5604)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.23/Sone.ipa",
           "size": 17152594,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.22",
-          "buildVersion": "22",
-          "date": "2026-12-27T16:01:10Z",
-          "localizedDescription": "- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)\n- Refine player and artist layouts, theme mix artwork and add optional motion wallpapers (78a5604)\n- Merge Milk and Neon into Neon Glass, bound design previews and refine playback and mix artwork (d6ab1be)\n- Animate player artwork, follow queue swipes, meter live PCM and enrich artist pages and crossfades (5555d1f)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.22/Sone.ipa",
-          "size": 12956622,
           "minOSVersion": "18.0"
         }
       ],
