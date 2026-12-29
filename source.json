@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.31",
+          "buildVersion": "31",
+          "date": "2026-12-29T20:13:22Z",
+          "localizedDescription": "- Keep scrolling blur at the top and align iOS playback, wallpaper and profile controls (309a0c5)\n- Stop system playback, stabilize player transitions and separate settings and saved library items (b7022f2)\n- Integrate Studio, curated foreground wallpapers and shared appearance controls (7dbe51b)\n- Refine iOS scroll-edge blur and Silk vinyl, restore the Aero meadow and refresh Scrapbook (40a5106)\n- Restore original Blockwelt landscapes, snowfall and Frutiger bubbles (2d574a0)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.31/Sone.ipa",
+          "size": 26275897,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.30",
           "buildVersion": "30",
           "date": "2026-12-29T19:17:10Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)\n- Refine player and artist layouts, theme mix artwork and add optional motion wallpapers (78a5604)\n- Merge Milk and Neon into Neon Glass, bound design previews and refine playback and mix artwork (d6ab1be)\n- Animate player artwork, follow queue swipes, meter live PCM and enrich artist pages and crossfades (5555d1f)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.22/Sone.ipa",
           "size": 12956622,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.21",
-          "buildVersion": "21",
-          "date": "2026-12-27T14:36:13Z",
-          "localizedDescription": "- Merge Milk and Neon into Neon Glass, bound design previews and refine playback and mix artwork (d6ab1be)\n- Animate player artwork, follow queue swipes, meter live PCM and enrich artist pages and crossfades (5555d1f)\n- Add recent collections, mix portraits, library selection, reviewed duplicates and offline limits (3db2fa7)\n- Show adjacent designs, refresh drawer wallpaper and refine Aero and Milk players (3c018b9)\n- Share the Settings scroll edge across tabs and refine mix labels and player artwork (1ee77ee)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.21/Sone.ipa",
-          "size": 10107872,
           "minOSVersion": "18.0"
         }
       ],
