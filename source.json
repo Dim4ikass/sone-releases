@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.33",
+          "buildVersion": "33",
+          "date": "2026-12-29T23:09:41Z",
+          "localizedDescription": "- Switch designs without flashes, refine the top scroll blur, unify motion and start songs sooner (3a65bc6)\n- Keep player seeks and buffers stable, show artwork sooner and preserve navigation across designs (3ee9858)\n- Keep scrolling blur at the top and align iOS playback, wallpaper and profile controls (309a0c5)\n- Stop system playback, stabilize player transitions and separate settings and saved library items (b7022f2)\n- Integrate Studio, curated foreground wallpapers and shared appearance controls (7dbe51b)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.33/Sone.ipa",
+          "size": 26294830,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.32",
           "buildVersion": "32",
           "date": "2026-12-29T21:06:43Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)\n- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.24/Sone.ipa",
           "size": 17164931,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.23",
-          "buildVersion": "23",
-          "date": "2026-12-27T17:44:17Z",
-          "localizedDescription": "- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)\n- Refine player and artist layouts, theme mix artwork and add optional motion wallpapers (78a5604)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.23/Sone.ipa",
-          "size": 17152594,
           "minOSVersion": "18.0"
         }
       ],
