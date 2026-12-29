@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.30",
+          "buildVersion": "30",
+          "date": "2026-12-29T19:17:10Z",
+          "localizedDescription": "- Integrate Studio, curated foreground wallpapers and shared appearance controls (7dbe51b)\n- Refine iOS scroll-edge blur and Silk vinyl, restore the Aero meadow and refresh Scrapbook (40a5106)\n- Restore original Blockwelt landscapes, snowfall and Frutiger bubbles (2d574a0)\n- Smooth iOS header and artwork transitions and renew the wallpaper collection (6aeeb95)\n- Restore Silk portrait controls, extend header blur and refresh mobile wallpapers and cover loading (e6eb96e)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.30/Sone.ipa",
+          "size": 26126377,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.29",
           "buildVersion": "29",
           "date": "2026-12-29T16:42:23Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Merge Milk and Neon into Neon Glass, bound design previews and refine playback and mix artwork (d6ab1be)\n- Animate player artwork, follow queue swipes, meter live PCM and enrich artist pages and crossfades (5555d1f)\n- Add recent collections, mix portraits, library selection, reviewed duplicates and offline limits (3db2fa7)\n- Show adjacent designs, refresh drawer wallpaper and refine Aero and Milk players (3c018b9)\n- Share the Settings scroll edge across tabs and refine mix labels and player artwork (1ee77ee)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.21/Sone.ipa",
           "size": 10107872,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.20",
-          "buildVersion": "20",
-          "date": "2026-12-27T13:41:54Z",
-          "localizedDescription": "- Animate player artwork, follow queue swipes, meter live PCM and enrich artist pages and crossfades (5555d1f)\n- Add recent collections, mix portraits, library selection, reviewed duplicates and offline limits (3db2fa7)\n- Show adjacent designs, refresh drawer wallpaper and refine Aero and Milk players (3c018b9)\n- Share the Settings scroll edge across tabs and refine mix labels and player artwork (1ee77ee)\n- Control the PC queue and support confirmed handoff and opt-in headphone transfers (4bc25f4)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.20/Sone.ipa",
-          "size": 10084956,
           "minOSVersion": "18.0"
         }
       ],
