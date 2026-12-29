@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.26",
+          "buildVersion": "26",
+          "date": "2026-12-29T00:22:33Z",
+          "localizedDescription": "- Restore Silk portrait controls, extend header blur and refresh mobile wallpapers and cover loading (e6eb96e)\n- Rework Silk playback, streamline the queue and tune player and settings performance (c83391e)\n- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)\n- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.26/Sone.ipa",
+          "size": 18990864,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.25",
           "buildVersion": "25",
           "date": "2026-12-28T23:30:59Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Unify iPhone scroll edges and expand Home, artist profiles, player and audio controls (083b616)\n- Add four iPhone themes, swipeable design gallery, Home shelves and grouped EQ controls (94fd355)\n- Add the Blockwelt theme, pixel jukebox and adaptive landscapes on iOS (bc8cae2)\n- Adjust Home and player spacing and refresh recommendations on pull (2355987)\n- Resolve incoming playback before presenting it in the idle mini player (926dc73)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.17/Sone.ipa",
           "size": 9637757,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.16",
-          "buildVersion": "16",
-          "date": "2026-12-27T03:08:46Z",
-          "localizedDescription": "- Add four iPhone themes, swipeable design gallery, Home shelves and grouped EQ controls (94fd355)\n- Add the Blockwelt theme, pixel jukebox and adaptive landscapes on iOS (bc8cae2)\n- Adjust Home and player spacing and refresh recommendations on pull (2355987)\n- Resolve incoming playback before presenting it in the idle mini player (926dc73)\n- Preserve the exact track occurrence when resuming from another device (bff4341)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.16/Sone.ipa",
-          "size": 9499886,
           "minOSVersion": "18.0"
         }
       ],
