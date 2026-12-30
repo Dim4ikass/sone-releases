@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.36",
+          "buildVersion": "36",
+          "date": "2026-12-30T21:03:49Z",
+          "localizedDescription": "- Resume large catalogue imports, restore artwork and remember playlist sorting (3e2c751)\n- Streamline mini players and speed up playback, cover loading and design transitions (37c54b8)\n- Add system song feedback, improve offline saves and refine player and design controls (2549dbd)\n- Restore SideStore updates on manual Codemagic builds and guard version order (86fd8ff)\n- Keep the original Sone iOS workflow name and ID for manual IPA builds (d1d5e62)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.36/Sone.ipa",
+          "size": 26598476,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.35",
           "buildVersion": "35",
           "date": "2026-12-30T01:37:31Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Restore Silk portrait controls, extend header blur and refresh mobile wallpapers and cover loading (e6eb96e)\n- Rework Silk playback, streamline the queue and tune player and settings performance (c83391e)\n- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)\n- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.26/Sone.ipa",
           "size": 18990864,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.25",
-          "buildVersion": "25",
-          "date": "2026-12-28T23:30:59Z",
-          "localizedDescription": "- Rework Silk playback, streamline the queue and tune player and settings performance (c83391e)\n- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)\n- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.25/Sone.ipa",
-          "size": 17216373,
           "minOSVersion": "18.0"
         }
       ],
