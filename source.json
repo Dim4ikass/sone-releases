@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.35",
+          "buildVersion": "35",
+          "date": "2026-12-30T01:37:31Z",
+          "localizedDescription": "- Restore SideStore updates on manual Codemagic builds and guard version order (86fd8ff)\n- Keep the original Sone iOS workflow name and ID for manual IPA builds (d1d5e62)\n- Prepare a manual unsigned IPA workflow without publishing or release credentials (f77f50c)\n- Unify player gestures and inline Studio details, simplify scrolling headers and smooth design changes (c474ec4)\n- Switch designs without flashes, refine the top scroll blur, unify motion and start songs sooner (3a65bc6)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.35/Sone.ipa",
+          "size": 26269945,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.33",
           "buildVersion": "33",
           "date": "2026-12-29T23:09:41Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Rework Silk playback, streamline the queue and tune player and settings performance (c83391e)\n- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)\n- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.25/Sone.ipa",
           "size": 17216373,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.24",
-          "buildVersion": "24",
-          "date": "2026-12-27T18:17:56Z",
-          "localizedDescription": "- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)\n- Preview and select Exportify and Apple Music lists and show early results across three catalogs (7c96143)\n- Bundle 60 themed mix sleeves, simplify player transitions and pause covered visuals (98489af)\n- Polish mix labels, reduce hidden animation work and recover Connect reads safely (960f6ff)\n- Give each iOS theme four dedicated mix sleeves and retire stock photos (d6abb83)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.24/Sone.ipa",
-          "size": 17164931,
           "minOSVersion": "18.0"
         }
       ],
