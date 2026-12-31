@@ -16,6 +16,15 @@
       "tintColor": "#4A7DFF",
       "versions": [
         {
+          "version": "1.0.39",
+          "buildVersion": "39",
+          "date": "2026-12-31T13:42:20Z",
+          "localizedDescription": "- Keep close editions distinct on import retry and guard playback duration overflows (5f68f05)\n- Guard import pauses and editions, filtered playback and queue artwork prefetch (ee3e6e2)\n- Keep cover palette through skips and smooth reversible player transitions (9d86c16)\n- Keep player swipes continuous and scale queues, collections and import retries (de731ce)\n- Share import catalog pages and preserve incomplete matches for selective retry (84927dc)",
+          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.39/Sone.ipa",
+          "size": 27064556,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.38",
           "buildVersion": "38",
           "date": "2026-12-31T01:44:46Z",
@@ -94,15 +103,6 @@
           "localizedDescription": "- Refine iOS scroll-edge blur and Silk vinyl, restore the Aero meadow and refresh Scrapbook (40a5106)\n- Restore original Blockwelt landscapes, snowfall and Frutiger bubbles (2d574a0)\n- Smooth iOS header and artwork transitions and renew the wallpaper collection (6aeeb95)\n- Restore Silk portrait controls, extend header blur and refresh mobile wallpapers and cover loading (e6eb96e)\n- Rework Silk playback, streamline the queue and tune player and settings performance (c83391e)",
           "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.28/Sone.ipa",
           "size": 16341663,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.27",
-          "buildVersion": "27",
-          "date": "2026-12-29T01:20:46Z",
-          "localizedDescription": "- Restore original Blockwelt landscapes, snowfall and Frutiger bubbles (2d574a0)\n- Smooth iOS header and artwork transitions and renew the wallpaper collection (6aeeb95)\n- Restore Silk portrait controls, extend header blur and refresh mobile wallpapers and cover loading (e6eb96e)\n- Rework Silk playback, streamline the queue and tune player and settings performance (c83391e)\n- Decode bundled mix covers directly, isolate player motion and simplify import and EQ (e9b667c)",
-          "downloadURL": "https://github.com/Dim4ikass/sone-releases/releases/download/v1.0.27/Sone.ipa",
-          "size": 15779984,
           "minOSVersion": "18.0"
         }
       ],
